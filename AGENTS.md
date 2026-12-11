@@ -6,8 +6,8 @@ Music Studio gives Mr. O'Neal, Pomfret's music teacher, one place for student pr
 
 - **Shipped:** delivered to Mr. O'Neal on October 7, 2026 as a Pomfret-only Apps Script deployment (#5), with the payroll time sheet connection (#4) and post-delivery fixes for dropdowns, doubles and the landing row (#7, Oct 8). GitHub Pages shows only a "moved" page (#6).
 - **Open:** no open pull requests and no code changes since October 8. Reminders, sheet-music tags and voice recaps are ideas, not planned work.
-- **Next:** nothing scheduled. New work starts only from a request by Mr. O'Neal.
-- **Waiting on:** no one. Not confirmed whether any follow-up was asked for after delivery.
+- **Next:** delivered and open for revisions. New work starts from a request by Mr. O'Neal.
+- **Waiting on:** no one right now.
 
 ## Club workflow
 
